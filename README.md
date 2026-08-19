@@ -1,33 +1,33 @@
-# Projet Desktop - Gestionnaire de tâches avancé
+# Advanced Task Manager – Desktop Project
 
-Application desktop développée avec Flutter dans le cadre du projet final.
+A desktop application developed with Flutter as part of the final project.
 
-L’objectif est de créer une application de gestion de tâches avancée avec une architecture propre, une persistance locale, une navigation par sidebar, un thème clair/sombre et des raccourcis clavier.
+The goal is to create an advanced task management application with a clean architecture, local data persistence, sidebar navigation, light/dark theme support, and keyboard shortcuts.
 
-## Fonctionnalités principales
+## Main Features
 
-* Création de projets
-* Affichage des tâches par projet
-* Création de tâches associées à un projet
-* Liste des tâches du jour
-* Liste des tâches de la semaine
-* Recherche de tâches
-* Suppression de tâches avec confirmation
-* Thème clair / sombre persistant
-* Persistance locale des données avec `shared_preferences`
-* Configuration de la fenêtre desktop avec `window_manager`
-* Tests unitaires avec `mockito`
-* Workflow GitHub Actions pour les tests et le build
+* Project creation
+* Display tasks by project
+* Create tasks associated with a project
+* Today's task list
+* Weekly task list
+* Task search
+* Task deletion with confirmation
+* Persistent light/dark theme
+* Local data persistence using `shared_preferences`
+* Desktop window configuration using `window_manager`
+* Unit testing with `mockito`
+* GitHub Actions workflow for testing and building
 
-## Raccourcis clavier
+## Keyboard Shortcuts
 
-| Raccourci  | Action                               |
-| ---------- | ------------------------------------ |
-| `Ctrl + N` | Créer une nouvelle tâche             |
-| `Ctrl + F` | Afficher / masquer la recherche      |
-| `Ctrl + D` | Basculer entre thème clair et sombre |
+| Shortcut   | Action                             |
+| ---------- | ---------------------------------- |
+| `Ctrl + N` | Create a new task                  |
+| `Ctrl + F` | Show / hide the search             |
+| `Ctrl + D` | Toggle between light and dark mode |
 
-## Technologies utilisées
+## Technologies Used
 
 * Flutter
 * Dart
@@ -39,9 +39,9 @@ L’objectif est de créer une application de gestion de tâches avancée avec u
 * Mockito
 * GitHub Actions
 
-## Architecture du projet
+## Project Architecture
 
-Le projet suit une architecture en plusieurs couches :
+The project follows a layered architecture:
 
 ```txt
 lib/
@@ -61,54 +61,54 @@ lib/
 
 ## Installation
 
-Cloner le projet :
+Clone the repository:
 
 ```bash
-git clone <url-du-repository>
+git clone <repository-url>
 cd Projet_Desktop_Yanice
 ```
 
-Installer les dépendances :
+Install dependencies:
 
 ```bash
 flutter pub get
 ```
 
-Générer les fichiers nécessaires à Freezed :
+Generate the files required by Freezed:
 
 ```bash
 dart run build_runner build --delete-conflicting-outputs
 ```
 
-Lancer l’application sur Windows :
+Run the application on Windows:
 
 ```bash
 flutter run -d windows
 ```
 
-## Tests
+## Testing
 
-Lancer les tests unitaires :
+Run unit tests:
 
 ```bash
 flutter test
 ```
 
-Analyser le projet :
+Analyze the project:
 
 ```bash
 flutter analyze
 ```
 
-## Build Windows
+## Windows Build
 
-Créer un build Windows :
+Create a Windows build:
 
 ```bash
 flutter build windows
 ```
 
-Le build généré se trouve dans :
+The generated build can be found in:
 
 ```txt
 build/windows/x64/runner/Release/
@@ -116,20 +116,21 @@ build/windows/x64/runner/Release/
 
 ## CI/CD
 
-Un workflow GitHub Actions est présent dans :
+A GitHub Actions workflow is available at:
 
 ```txt
 .github/workflows/flutter-ci.yml
 ```
 
-Il permet de lancer automatiquement :
+It automatically performs the following steps:
 
-* l’installation des dépendances ;
-* la génération des fichiers ;
-* l’analyse du projet ;
-* les tests unitaires ;
-* le build Windows.
+* Install dependencies
+* Generate the required files
+* Analyze the project
+* Run unit tests
+* Build the Windows application
 
-## Auteur
+## Author
 
-Projet réalisé par Yanice Hourcade.
+Project developed by **Yanice Hourcade**.
+
